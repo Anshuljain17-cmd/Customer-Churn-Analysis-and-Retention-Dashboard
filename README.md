@@ -8,8 +8,6 @@ Find out which telecom customers are most likely to leave, why, and how many to 
 A telecom company loses customers every month. Winning a new customer usually costs more than keeping an existing one, so a retention team wants a short list of customers who are likely to leave, the reasons, and an idea of how many calls are worth making.
 
 ## Demo
-[PASTE YOUR VIDEO LINK HERE]
-
 ![Overview](screenshots/01-overview.png)
 ![Who churns](screenshots/02-who-churns.png)
 ![Campaign planner](screenshots/03-campaign-planner.png)
