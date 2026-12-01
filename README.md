@@ -91,3 +91,9 @@ Step 1 downloads the public dataset into a `data` folder. No API key is needed.
 
 ## Data credit
 IBM's public Telco customer churn sample dataset (fictional company).
+
+
+## Project links
+- GitHub repository: https://github.com/Anshuljain17-cmd/Customer-Churn-Analysis-and-Retention-Dashboard
+- Portfolio: https://anshuljain17-cmd.github.io/Anshuljain.github.io/
+- LinkedIn: https://www.linkedin.com/in/anshul-jain-4a3505329/
