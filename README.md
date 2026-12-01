@@ -2,7 +2,7 @@
 
 Find out which telecom customers are most likely to leave, why, and how many to contact first. Includes honest model testing, a risk ranking, a campaign planner and a call list.
 
-> Built on IBM's public sample dataset about a **fictional** telecom company (7,043 customers). The dataset is downloaded by the script and is not stored in this repository. All money figures in the planner are illustrative assumptions.
+> Built on IBM's public sample dataset about a **fictional** telecom company (7,043 customers).The raw dataset is downloaded by the script. Small output files (risk scores, call list, cut-off analysis) are included so the dashboard runs without re-running every step. All money figures in the planner are illustrative assumptions.
 
 ## The business problem
 A telecom company loses customers every month. Winning a new customer usually costs more than keeping an existing one, so a retention team wants a short list of customers who are likely to leave, the reasons, and an idea of how many calls are worth making.
